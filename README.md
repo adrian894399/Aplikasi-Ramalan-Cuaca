@@ -140,12 +140,12 @@ Pastikan perangkat komputer sudah terpasang:
 
 ## 4. Hasil Screenshot Aplikasi
 
-Berikut dokumentasi lengkap hasil pengujian langsung **Aplikasi Ramalan Cuaca (`Cek Cuaca`)** pada berbagai skenario — mulai dari *splash screen* kustom, muat otomatis kota default, pencarian kota dalam & luar negeri dengan variasi kondisi cuaca (**Berawan**, **Hujan**, **Cerah**), hingga penanganan error:
+Berikut dokumentasi lengkap hasil pengujian langsung **Aplikasi Ramalan Cuaca (`Cek Cuaca`)** pada berbagai skenario — mulai dari proses pemuatan (*bundling*) di **Expo Go** dengan branding pengembang, muat otomatis kota default, pencarian kota dalam & luar negeri dengan variasi kondisi cuaca (**Berawan**, **Hujan**, **Cerah**), hingga penanganan error:
 
-| 1. Splash Screen & Branding Kustom | 2. Tampilan Awal (Auto-Load Bandung) |
+| 1. Loading / Bundling di Expo Go | 2. Tampilan Awal (Auto-Load Bandung) |
 | :---: | :---: |
-| <img src="./screenshots/01-splash-screen.png" alt="Splash Screen Kustom Cek Cuaca" width="250" /> | <img src="./screenshots/02-cuaca-bandung.png" alt="Tampilan Awal Cuaca Bandung" width="250" /> |
-| *Splash screen tema gelap (`#0f172a`) dengan ikon cuaca dan watermark **Crafted by Adrian Akbar Firdaus (41155050240017)**.* | *Saat aplikasi dibuka, cuaca **Kota Bandung, Indonesia** otomatis dimuat (`25°C`, kondisi **Berawan**, angin `2.1 km/j`).* |
+| <img src="./screenshots/01-loading-expo-go.png" alt="Loading Bundling Expo Go Cek Cuaca by Adrian Akbar Firdaus" width="250" /> | <img src="./screenshots/02-cuaca-bandung.png" alt="Tampilan Awal Cuaca Bandung" width="250" /> |
+| *Tampilan proses bundling langsung di HP Android melalui **Expo Go** dengan branding **Cek Cuaca • by Adrian Akbar Firdaus**.* | *Saat aplikasi dibuka, cuaca **Kota Bandung, Indonesia** otomatis dimuat (`25°C`, kondisi **Berawan**, angin `2.1 km/j`).* |
 
 | 3. Pencarian Kota Indonesia (Kondisi Hujan) | 4. Pencarian Kota Internasional (Kondisi Cerah) |
 | :---: | :---: |
