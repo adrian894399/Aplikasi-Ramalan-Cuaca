@@ -6,6 +6,13 @@ Aplikasi mobile pemantau cuaca real-time berbasis **React Native (Expo)**, **Exp
 - **NIM:** 41155050240017
 - **Repository:** [Aplikasi-Ramalan-Cuaca](https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca)
 
+### Download Aplikasi (Android APK)
+
+[![Download APK v1.0.0](https://img.shields.io/badge/Download_APK-v1.0.0_(Android)-0284c7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca/releases/download/v1.0.0/Cek-Cuaca-v1.0.0.apk)
+
+- **Unduh Langsung APK:** [Cek-Cuaca-v1.0.0.apk (`v1.0.0`)](https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca/releases/download/v1.0.0/Cek-Cuaca-v1.0.0.apk)
+- **Halaman GitHub Releases:** [Releases `v1.0.0`](https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca/releases/tag/v1.0.0)
+
 ---
 
 ## 1. Latar Belakang Aplikasi
@@ -89,7 +96,18 @@ weather-app/
 
 ## 3. Cara Menjalankan dan Memakai Aplikasi
 
-### A. Prasyarat
+### A. Install Langsung via File APK (Direkomendasikan untuk HP Android)
+Anda dapat langsung menginstal aplikasi di HP Android tanpa perlu memasang Node.js atau Expo Go:
+1. Unduh file **`Cek-Cuaca-v1.0.0.apk`** melalui link berikut:
+   - Link langsung: [Download `Cek-Cuaca-v1.0.0.apk`](https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca/releases/download/v1.0.0/Cek-Cuaca-v1.0.0.apk)
+   - Atau buka tab **[Releases](https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca/releases)** pada repository GitHub ini.
+2. Buka file APK yang sudah terunduh di perangkat Android (minimal **Android 7.0 / API 24**, arsitektur `arm64-v8a` / `armeabi-v7a`).
+3. Ketuk **Instal**. *(Jika muncul peringatan keamanan, aktifkan izin **Instal dari sumber tidak dikenal / Unknown sources**.)*
+4. Setelah selesai, buka aplikasi **Cek Cuaca • by Adrian Akbar Firdaus** langsung dari layar utama HP Anda.
+
+### B. Menjalankan dari Source Code (Pengembangan / Expo Go)
+
+#### Prasyarat
 Pastikan perangkat komputer sudah terpasang:
 - **Node.js** (disarankan versi LTS) beserta **npm / npx**
 - Salah satu perangkat uji berikut:
@@ -97,7 +115,7 @@ Pastikan perangkat komputer sudah terpasang:
   - **Android Emulator** (melalui Android Studio), atau
   - **Browser Web** (Chrome / Edge / Firefox)
 
-### B. Instalasi & Menjalankan Aplikasi
+#### Instalasi & Menjalankan Server Expo
 1. Clone repository ini lalu masuk ke folder proyek:
    ```bash
    git clone https://github.com/adrian894399/Aplikasi-Ramalan-Cuaca.git
